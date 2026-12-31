@@ -1,0 +1,16 @@
+# Your own data. Keep these out of a shared repo: they hold names, chat stats, trips and pictures.
+data.js
+assets/
+settings.json
+
+# Instagram exports, in case one is unzipped in here
+*.zip
+instagram-*/
+your_instagram_activity/
+personal_information/
+connections/
+ads_information/
+media/
+
+__pycache__/
+.claude/

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Instagram, Weighed</title>
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="segments" id="segments" aria-hidden="true"></div>
+    <div class="who">
+      <span class="avatar"><img src="assets/avatar.jpg" alt="" onerror="this.parentElement.remove()" /></span>
+      <b id="who-name"></b><span id="who-year"></span>
+      <button type="button" id="hide-names" aria-pressed="false">Hide names</button>
+    </div>
+  </header>
+  <main id="deck"></main>
+  <nav class="step" aria-label="Slides">
+    <button type="button" id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" /></svg></button>
+    <button type="button" id="next" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" /></svg></button>
+  </nav>
+  <div id="tip" role="status"></div>
+  <noscript>This page needs JavaScript to draw your stats.</noscript>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
